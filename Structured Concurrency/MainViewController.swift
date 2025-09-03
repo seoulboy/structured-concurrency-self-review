@@ -95,5 +95,15 @@ final class MainViewController: UIViewController {
             for: .touchUpInside
         )
         buttons.append(taskGroupShowOnLoadButton)
+        
+        let allTypesButton = UIButton(type: .system)
+        allTypesButton.setTitle("All Types", for: .normal)
+        allTypesButton.addAction(
+            UIAction { [weak self] _ in
+                self?.navigationController?.pushViewController(AllTypesOfAsyncViewController(), animated: true)
+            },
+            for: .touchUpInside
+        )
+        buttons.append(allTypesButton)
     }
 }
